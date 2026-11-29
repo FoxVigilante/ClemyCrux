@@ -18,7 +18,7 @@
 ### - tomlplusplus
 
 
-# If you saw any bad code, or noticed there was a gap that could be patched, issue me a headache and I'll take care of it. Or save me the headache and request a pull.
+# If you saw any bad code, or noticed there was a gap that could be patched, issue me a headache and I'll take care of it.
 
 ---
 Notes to myself and you:
