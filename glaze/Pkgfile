@@ -1,21 +1,24 @@
-# Description: Header-only C++ serialization library
+# Description: Extremely fast, in memory, serialization, reflection, and RPC library for C++
 # URL: https://github.com/stephenberry/glaze
+# Maintainer: Jay Lanagan, j at lngn dot net
+# Depends on:
 
 name=glaze
-version=7.2.0
+version=9.1.0
 release=1
-source=(https://github.com/stephenberry/$name/archive/refs/tags/v$version.tar.gz)
+source=(https://github.com/stephenberry/$name/archive/v${version}/$name-$version.tar.gz)
 
 build() {
-    cd "$SRC/glaze-$version"
-
-    cmake -S . -B build \
-        -DCMAKE_BUILD_TYPE=Release \
-        -DCMAKE_INSTALL_PREFIX=/ \
-        -DCMAKE_INSTALL_LIBDIR=lib \
-        -Dglaze_BUILD_EXAMPLES=OFF
-
+    cmake -S $name-$version -B build -G Ninja \
+        -D CMAKE_INSTALL_PREFIX=/usr \
+        -D CMAKE_INSTALL_LIBDIR=lib \
+        -D CMAKE_BUILD_TYPE=Release \
+        -D CMAKE_CXX_FLAGS_RELEASE="$CXXFLAGS" \
+        -D BUILD_TESTING=OFF \
+        -Wno-dev
     cmake --build build
+    DESTDIR=$PKG cmake --install build
 
-    DESTDIR="$PKG" cmake --install build
+  rm $PKG/usr/include/glaze/ext/README.md
 }
+
