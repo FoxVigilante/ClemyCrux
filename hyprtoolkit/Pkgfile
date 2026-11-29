@@ -1,0 +1,17 @@
+# Description: A modern C++ Wayland-native GUI toolkit
+# URL: https://github.com/hyprwm/hyprtoolkit
+# Maintainer: Clementine
+
+name=hyprtoolkit
+version=0.7.0
+release=1
+source=(https://github.com/hyprwm/$name/archive/refs/tags/v$version.tar.gz)
+renames=($name#$version-$release.tar.gz)
+
+build () {
+    mv ./*/ $name
+    cd $name
+    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/ -B ./build
+    cmake --build ./build --config Release
+    cmake --install ./build --prefix $PKG
+}

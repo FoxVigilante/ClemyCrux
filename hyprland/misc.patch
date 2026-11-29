@@ -1,0 +1,78 @@
+--- o/src/helpers/math/Expression.cpp	2026-11-27 15:01:22.534165693 +0000
++++ m/src/helpers/math/Expression.cpp	2026-11-27 16:16:04.040188071 +0000
+@@ -1,5 +1,5 @@
+ #include "Expression.hpp"
+-#include "muParser.h"
++#include <muParser.h>
+ #include "../../debug/log/Logger.hpp"
+ 
+ #include <cctype>
+--- o/src/ipc/s1/S1.cpp	2026-11-27 15:01:22.716877047 +0000
++++ m/src/ipc/s1/S1.cpp	2026-11-27 16:50:51.967906726 +0000
+@@ -144,8 +144,10 @@
+         if (request[i] == '\\') {
+             if (i < request.size() && (request[i + 1] == '\\' || request[i + 1] == ';'))
+                 ++i;
+-            else
+-                LOG(Log::ERR, "Malformed socket1 request: invalid escape sequence {} at position {}, using it verbatim", request.subview(i, 2), i);
++            else {
++		std::string_view req{request};
++                LOG(Log::ERR, "Malformed socket1 request: invalid escape sequence {} at position {}, using it verbatim", req.substr(i, 2), i);
++	    }
+         }
+         parsedCommand << request[i];
+     }
+--- o/src/keybinds/Key.cpp	2026-11-27 15:01:22.643017837 +0000
++++ m/src/keybinds/Key.cpp	2026-11-27 16:54:32.734199847 +0000
+@@ -77,7 +77,7 @@
+     if (empty())
+         return false;
+ 
+-    return ev.visit([&](auto&& value) {
++    return std::visit([&](auto&& value) {
+         using T = std::decay_t<decltype(value)>;
+         if constexpr (std::is_same_v<T, SKeysymPattern>)
+             return m_sym && value.sym == *m_sym;
+@@ -89,7 +89,7 @@
+             return m_event && value.ev == *m_event;
+         else
+             return false;
+-    });
++    }, ev);
+ }
+ 
+ bool CKey::matches(const SResolvedKey& key) const {
+--- o/src/output/Monitor.cpp	2026-11-27 15:01:23.023778987 +0000
++++ m/src/output/Monitor.cpp	2026-11-27 17:09:03.220468298 +0000
+@@ -705,7 +705,8 @@
+         std::ranges::sort(sortedModes, sortFunc);
+         if (sortedModes.size() > 3)
+             sortedModes.erase(sortedModes.begin() + 3, sortedModes.end());
+-        requestedModes.insert_range(requestedModes.end(), sortedModes | std::views::reverse);
++	auto x = sortedModes | std::views::reverse;
++        requestedModes.insert(requestedModes.end(), x.cbegin(), x.cend());
+     };
+ 
+     // last fallback is always preferred mode
+--- o/src/xwayland/XWM.hpp	2026-11-09 11:14:19.000000000 +0000
++++ m/src/xwayland/XWM.hpp	2026-11-27 14:15:13.609319489 +0000
+@@ -216,7 +216,7 @@
+     std::vector<SP<CX11DataOffer>>            m_dndDataOffers;
+ 
+     inline xcb_connection_t*                  getConnection() {
+-        return m_connection ? *m_connection : nullptr;
++        return m_connection ? static_cast<xcb_connection_t*>(*m_connection) : nullptr;
+     }
+     struct {
+         CHyprSignalListener newWLSurface;
+--- o/src/helpers/MiscFunctions.cpp	2026-11-27 15:01:22.518904929 +0000
++++ m/src/helpers/MiscFunctions.cpp	2026-11-27 16:09:18.875359858 +0000
+@@ -474,7 +474,7 @@
+     });
+ 
+     return [&](auto&&... prefixes) -> bool {
+-        return (... || std::ranges::starts_with(str_view, prefixes));
++	return (... || (str.size() >= prefixes.size() && std::equal(prefixes.begin(), prefixes.end(), str_view.begin())));
+     }("true"sv, "yes"sv, "on"sv);
+     // clang-format on
+ }

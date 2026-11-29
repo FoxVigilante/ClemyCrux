@@ -1,1 +1,4 @@
-acfe49784b7804b8f0225e51ba6ceb8f  hyprland#0.55.2-1.tar.gz
+d92c9c57e89e3d5a4b8b0012d58cdcae  bpo.patch
+74afc5ca19a7c0a7b1b82c70c1d00a3e  embed.patch
+d6f883bb7f78f58a82f6cf0675664b20  hyprland#0.57.2-1.tar.gz
+e309befa2660ff785f69b76567295ad1  misc.patch

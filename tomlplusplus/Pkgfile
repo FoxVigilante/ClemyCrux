@@ -1,0 +1,27 @@
+# Description: TOML config parser for serializer C++
+# URL: https://marzer.github.io/tomlplusplus/
+# Maintainer: Clementine
+
+name=tomlplusplus
+version=3.5.1
+release=1
+source=(https://github.com/marzer/$name/archive/refs/tags/v$version.tar.gz)
+renames=($name#$version-$release.tar.gz)
+
+build () {
+    mv ./*/ $name
+    cd $name
+    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/ -B ./build
+    cmake --build ./build --config Release
+    cmake --install ./build --prefix $PKG
+    mkdir $PKG/usr/lib64/pkgconfig/
+
+#   echo "prefix=/usr
+#includedir=\${prefix}/include
+
+#Name: tomlplusplus
+#Description: TOML config file parser and serializer for C++
+#URL: https://marzer.github.io/tomlplusplus
+#Version: $version
+#Cflags: -I\${includedir}" > $PKG/usr/lib64/pkgconfig/tomlplusplus.pc
+}

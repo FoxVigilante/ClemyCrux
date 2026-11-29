@@ -1,0 +1,21 @@
+# Description: Header-only C++ serialization library
+# URL: https://github.com/stephenberry/glaze
+
+name=glaze
+version=7.2.0
+release=1
+source=(https://github.com/stephenberry/$name/archive/refs/tags/v$version.tar.gz)
+
+build() {
+    cd "$SRC/glaze-$version"
+
+    cmake -S . -B build \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/ \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -Dglaze_BUILD_EXAMPLES=OFF
+
+    cmake --build build
+
+    DESTDIR="$PKG" cmake --install build
+}

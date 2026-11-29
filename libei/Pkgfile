@@ -1,0 +1,24 @@
+# Description: Library for Emulated Input
+# URL: https://libinput.pages.freedesktop.org/libei/
+# Maintainer: Jay Lanagan, j at lngn dot net
+# Depends on: libxkbcommon python3-attrs python3-jinja2 python3-pyyaml
+
+name=libei
+version=1.6.0
+release=1
+source=(https://gitlab.freedesktop.org/libinput/$name/-/archive/$version/$name-$version.tar.gz)
+build() {
+  prt-get isinst elogind && PKGMK_LIBEI+=' -D sd-bus-provider=libelogind' || PKGMK_LIBEI+=' -D sd-bus-provider=basu'
+
+  meson setup $name-$version build $PKGMK_LIBEI \
+    --prefix=/usr \
+    --buildtype=plain \
+    --wrap-mode nodownload \
+    -D b_lto=true \
+    -D b_pie=true \
+    -D liboeffis=auto \
+    -D tests=disabled
+  meson compile -C build
+  DESTDIR=$PKG meson install -C build
+}
+
