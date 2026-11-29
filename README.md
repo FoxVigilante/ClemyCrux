@@ -2,7 +2,7 @@
 
 ## Ports:
 - aquamarine
-- glaze
+- glaze: **Using jlngn's sources**
 - hyprcursor
 - hyprgraphics
 - hyprland
@@ -13,10 +13,14 @@
 - hyprutils
 - hyprwayland-scanner
 - hyprwire
-- libei
+- libei: **Using jlngn's sources**
 - muparser
 - tomlplusplus
 
+
+### External sources:
+jlngn: https://codeberg.org/jlngn/portastrophe
+Debian: https://packages.debian.org & https://udd.debian.org/patches.cgi
 
 #### If you saw any bad code, or noticed there was a gap that could be patched, issue me a headache and I'll take care of it. Or you can save me the headache and request a pull!
 
