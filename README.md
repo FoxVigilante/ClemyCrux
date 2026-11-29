@@ -6,10 +6,10 @@
 - hyprcursor
 - hyprgraphics
 - hyprland
-- hyprland-guiutils: wip.
+- hyprland-guiutils: **WIP.** ⚠️
 - hyprland-protocols
 - hyprlang
-- hyprtoolkit
+- hyprtoolkit: **WIP.** ⚠️
 - hyprutils
 - hyprwayland-scanner
 - hyprwire
