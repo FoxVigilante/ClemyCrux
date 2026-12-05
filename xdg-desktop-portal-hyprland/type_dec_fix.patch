@@ -1,0 +1,45 @@
+--- a/src/globalshortcuts/global_shortcuts.c	2023-08-03 17:08:45.000000000 +0000
++++ b/src/globalshortcuts/global_shortcuts.c	2026-12-03 13:46:05.037334012 +0000
+@@ -145,7 +145,7 @@
+ 
+             while (innerRet > 0) {
+                 char type;
+-                char *container;
++                const char *container;
+                 sd_bus_message_peek_type(msg, &type, &container);
+ 
+                 if (type != 'r') break;
+@@ -313,7 +313,7 @@
+ 
+     struct globalShortcutsClient *client, *tmp_client;
+     wl_list_for_each_reverse_safe(client, tmp_client, &state->shortcutsInstance.shortcutClients, link) {
+-        if (strcmp(client->session, session_handle) == 0) {
++        if (strcmp(client->session->session_handle, session_handle) == 0) {
+             logprint(DEBUG, "dbus: bind shortcuts: found matching client %s", client->session);
+             break;
+         }
+@@ -328,7 +328,7 @@
+ 
+         while (innerRet > 0) {
+             char type;
+-            char *container;
++            const char *container;
+             sd_bus_message_peek_type(msg, &type, &container);
+ 
+             if (type != 'r') break;
+@@ -468,7 +468,7 @@
+     bool foundClient = false;
+     struct globalShortcutsClient *client, *tmp_client;
+     wl_list_for_each(client, &state->shortcutsInstance.shortcutClients, link) {
+-        if (strcmp(client->session, session_handle) == 0) {
++        if (strcmp(client->session->session_handle, session_handle) == 0) {
+             logprint(DEBUG, "dbus: bind shortcuts: found matching client %s", client->session);
+             foundClient = true;
+             break;
+@@ -534,4 +534,4 @@
+     logprint(DEBUG, "dbus: gs: ret bind %d", ret);
+ 
+     // register to hl
+-}
+\ No newline at end of file
++}

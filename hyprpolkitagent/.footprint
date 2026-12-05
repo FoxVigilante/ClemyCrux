@@ -1,0 +1,11 @@
+drwxr-xr-x	root/root	lib/
+drwxr-xr-x	root/root	lib/systemd/
+drwxr-xr-x	root/root	lib/systemd/user/
+-rw-r--r--	root/root	lib/systemd/user/hyprpolkitagent.service
+drwxr-xr-x	root/root	usr/
+drwxr-xr-x	root/root	usr/libexec/
+-rwxr-xr-x	root/root	usr/libexec/hyprpolkitagent
+drwxr-xr-x	root/root	usr/share/
+drwxr-xr-x	root/root	usr/share/dbus-1/
+drwxr-xr-x	root/root	usr/share/dbus-1/services/
+-rw-r--r--	root/root	usr/share/dbus-1/services/org.hyprland.hyprpolkitagent.service
