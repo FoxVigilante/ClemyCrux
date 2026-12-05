@@ -1,21 +1,8 @@
 # ClemyCrux
 
-## Ports:
-- aquamarine
+## Package state:
 - glaze: **Using jlngn's sources**
-- hyprcursor
-- hyprgraphics
-- hyprland
-- hyprland-guiutils: **WIP.** ⚠️
-- hyprland-protocols
-- hyprlang
-- hyprtoolkit: **WIP.** ⚠️
-- hyprutils
-- hyprwayland-scanner
-- hyprwire
 - libei: **Using jlngn's sources**
-- muparser
-- tomlplusplus
 
 
 ### External sources:
