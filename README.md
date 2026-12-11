@@ -1,5 +1,6 @@
 # ClemyCrux
 
+<<<<<<< HEAD
 ## Ports:
 - aquamarine
 - friendnet (READ THE README PLZ!)
@@ -20,6 +21,11 @@
 - mpvpaper
 - tomlplusplus
 - xdg-desktop-portal-hyprland
+=======
+## Package state:
+- glaze: **Using jlngn's sources**
+- libei: **Using jlngn's sources**
+>>>>>>> d4881beef1c7fde9903ee5beb2bb64b4fcd07b2c
 
 
 ### External sources:
