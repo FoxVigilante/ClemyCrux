@@ -3,6 +3,6 @@
 #
 
 ROOT_DIR=/usr/ports/clemy/
-URL=https://raw.github.com/FoxVigilante/ClemyCrux/3.8/
+URL=https://raw.githubusercontent.com/FoxVigilante/ClemyCrux/3.8/
 
 # End of file
