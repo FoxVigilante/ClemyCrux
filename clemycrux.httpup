@@ -1,0 +1,8 @@
+#
+# /etc/ports/clemy.httpup: Clementine's port including hyprland.
+#
+
+ROOT_DIR=/usr/ports/clemy/
+URL=https://raw.github.com/FoxVigilante/ClemyCrux/3.8/
+
+# End of file
