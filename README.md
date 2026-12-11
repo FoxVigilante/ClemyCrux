@@ -2,20 +2,24 @@
 
 ## Ports:
 - aquamarine
+- friendnet (READ THE README PLZ!)
 - glaze: **Using jlngn's sources**
 - hyprcursor
 - hyprgraphics
 - hyprland
-- hyprland-guiutils: **WIP.** ⚠️
+- hyprland-guiutils
 - hyprland-protocols
 - hyprlang
-- hyprtoolkit: **WIP.** ⚠️
+- hyprpolkitagent
+- hyprtoolkit
 - hyprutils
 - hyprwayland-scanner
 - hyprwire
 - libei: **Using jlngn's sources**
 - muparser
+- mpvpaper
 - tomlplusplus
+- xdg-desktop-portal-hyprland
 
 
 ### External sources:
