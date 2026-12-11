@@ -1,0 +1,50 @@
+#!/bin/sh
+#
+# /etc/rc.d/friendnet: start/stop friendnet daemons
+#
+
+SSD=/sbin/start-stop-daemon
+FNS=/usr/bin/friendnet-server
+FNC=/usr/bin/friendnet-client
+FNS_PID=/run/friendnet/friendnet-server.pid
+FNC_PID=/run/friendnet/friendnet-client.pid
+DIR="/etc/friendnet/"
+OPT="-nocli"
+ID="friendnet"
+
+print_status() {
+    $SSD --status --pidfile $2
+    case $? in
+    0) echo "$1 is running with pid $(cat $2)" ;;
+    1) echo "$1 is not running but the pid file $2 exists" ;;
+    3) echo "$1 is not running" ;;
+    4) echo "Unable to determine the program status" ;;
+    esac
+}
+
+case $1 in
+start)
+    mkdir -p $DIR
+    install -o friendnet -g friendnet -d /run/friendnet
+    install -o friendnet -g friendnet -d /var/lib/friendnet/
+    $SSD -u $ID -b -m -d $DIR -p $FNS_PID -x $FNS -S -- $OPT
+    $SSD -u $ID -b -m -d $DIR -p $FNC_PID -x $FNC -S -- -webaddr "http://0.0.0.0:20042" -datadir /var/lib/friendnet/
+    ;;
+stop)
+    $SSD --stop --remove-pidfile --retry 10 --pidfile $FNS_PID
+    $SSD --stop --remove-pidfile --retry 10 --pidfile $FNC_PID
+    ;;
+restart)
+    $0 stop
+    $0 start
+    ;;
+status)
+    print_status $FNS $FNS_PID
+    print_status $FNC $FNC_PID
+    ;;
+*)
+    echo "usage: $0 [start|stop|restart|status]"
+    ;;
+esac
+
+# End of file

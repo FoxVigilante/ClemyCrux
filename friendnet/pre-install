@@ -1,0 +1,2 @@
+#!/bin/sh
+getent group friendnet || /usr/sbin/useradd -M friendnet

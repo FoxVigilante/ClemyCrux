@@ -1,0 +1,13 @@
+I gotta apology for this package.
+FriendNet doesn't really have a daemon mode so I had to do some tricks over it to fix it and get a daemon-like functionality out of it.
+You'll need to do some extra work to get it working.
+
+Firstly, for the admin WebUI token, you should edit the /etc/friendnet/server.json file to change it, the default is "some-secure-random-token".
+
+Secondly, for the client WebUI, it should automatically launch your browser with the token and the link but if it didn't then you'll need to follow this order:
+- start the daemon by executing: /etc/rc.d/friendnet start
+- kill the friendnet-clien (No T at the end) by: sudo kill friendnet-clien
+- then run this to launch the client through a terminal with sudo: sudo friendnet-client -datadir /var/lib/friendnet/  (the datadir basically just gets the data from the /var/lib/friendnet/ folder.)
+- Then you should be prompted by the token and the link with the token.
+
+I apologise again, I tried my best to keep it neat but I wasn't able to. Good luck! <3

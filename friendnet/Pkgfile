@@ -1,0 +1,27 @@
+# Description: File sharing for friends, like a mini-Soulseek. No port forwarding needed!
+# URL: https://github.com/termermc/FriendNet
+# Maintainer: Clementine
+# Depends on: go nodejs npm git
+
+name=friendnet
+version=1.2.2
+release=1
+source=(https://github.com/termermc/$name/archive/refs/tags/v$version.tar.gz
+friendnet
+server.json)
+renames=($name#$version-$release.tar.gz)
+
+build () {
+    cd FriendNet-$version
+    make client
+    make server
+    make rpcclient
+    install -d $PKG/usr/bin
+    mv client/friendnet-client $PKG/usr/bin
+    mv server/friendnet-server $PKG/usr/bin
+    mv rpcclient/friendnet-rpcclient $PKG/usr/bin
+    install -d $PKG/etc/rc.d/
+    install -d $PKG/etc/friendnet/
+    mv $SRC/friendnet $PKG/etc/rc.d/
+    mv $SRC/server.json $PKG/etc/friendnet/
+}

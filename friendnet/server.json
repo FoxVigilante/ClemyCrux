@@ -1,0 +1,32 @@
+{
+  "$schema": "https://friendnet.org/schema/server-config.schema.json",
+  "listen": [
+    "0.0.0.0:20038",
+    "[::]:20038"
+  ],
+  "db_path": "/var/lib/friendnet/server.db",
+  "pem_path": "server.pem",
+  "disable_update_checker": false,
+  "rpc": {
+    "https_pem_path": "rpc.pem",
+    "interfaces": [
+      {
+        "address": "unix:///run/friendnet-server.sock",
+        "allowed_methods": [
+          "*"
+        ],
+        "cors_allow_all_origins": false,
+        "enable_admin_ui": false,
+        "enable_hows": false
+      },
+      {
+        "address": "http://127.0.0.1:8080",
+        "allowed_methods": ["*"],
+        "cors_allow_all_origins": true,
+        "enable_admin_ui": true,
+    	"bearer_token": "some-secure-random-token",
+        "enable_hows": false
+      }
+    ]
+  }
+}
