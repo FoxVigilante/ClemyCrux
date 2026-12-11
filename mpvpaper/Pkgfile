@@ -1,0 +1,16 @@
+# Description: A video wallpaper program for wlroots based wayland compositors.
+# URL: https://github.com/GhostNaN/mpv
+# Maintainer: Clementine
+# Depends on: wlroots mpv xorg-libpixman
+
+name=mpvpaper
+version=1.9
+release=1
+source=(https://github.com/GhostNaN/$name/archive/refs/tags/$version.tar.gz)
+
+build() {
+    cd $name-$version
+    meson setup build --prefix=/usr
+    ninja -C build
+    DESTDIR=$PKG ninja -C build install
+}
