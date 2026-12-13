@@ -1,0 +1,14 @@
+# Description: LCOV is a code-coverage analysis tool.
+# URL: https://github.com/linux-test-project/lcov
+# Maintainer: Clementine
+# Depends on: p5-capture-tiny p5-datetime p5-devel-stacktrace p5-json-xs p5-scalar-list-utils p5-clone
+
+name=lcov
+version=2.6
+release=1
+source=(https://github.com/linux-test-project/$name/archive/refs/tags/v$version.tar.gz)
+
+build () {
+    cd $name-$version
+    make PREFIX=$PKG/usr install LCOV_NO_DOC=1
+}

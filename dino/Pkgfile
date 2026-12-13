@@ -1,0 +1,22 @@
+# Description: Modern XMPP ("Jabber") Chat Client using GTK/Vala
+# URL: https://dino.im/
+# Maintainer: Clementine
+# Depends on: libadwaita gettext icu libgee qrencode sqlite3 gpgme libgcrypt libomemo-c libsrtp glib-networking libnice libsoup3 gstreamer webrtc-audio-processing
+# Optional: ttf-nerd-fonts-symbols
+
+name=dino
+version=0.5.1
+release=1
+source=(https://github.com/dino/$name/archive/refs/tags/v$version.tar.gz)
+
+build () {
+    cd $name-$version
+
+    prt-get isinst libva && buildOPT+="-Dplugin-rtp-vaapi=enabled "
+    prt-get isinst openh264 && buildOPT+="-Dplugin-rtp-h264=enabled"
+
+    meson setup build -Dplugin-notification-sound=enabled $buildOPT --prefix=/usr
+    meson compile -C build
+
+    DESTDIR=$PKG meson install -C build --no-rebuild
+}

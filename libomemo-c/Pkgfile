@@ -1,0 +1,22 @@
+# Description: Fork of libsignal-protocol-c adding support for OMEMO XEP-0384 0.5.0+
+# URL: https://github.com/dino/libomemo-c
+# Maintainer: Clementine
+# Depends on: check lcov protobuf-c
+
+name=libomemo-c
+version=0.5.1
+release=1
+source=(https://github.com/dino/$name/archive/refs/tags/v$version.tar.gz)
+
+build () {
+    cd $name-$version
+    mkdir build
+    cd build
+
+    CFLAGS+=" -fPIC"
+    CXXFLAGS+=" -fPIC"
+
+    cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX:PATH=/usr ..
+    make
+    DESTDIR=$PKG cmake --install .
+}
