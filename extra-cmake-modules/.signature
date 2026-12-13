@@ -1,2 +1,5 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW94yE7BHl9jIWbJBj1nSq8IpB8puSxGXaIqbJ6M+uDUEVwo4qw8G29iqp2rHm0O6iC+cf+xAURRk7c03C2ALsYiw0=
+RWSDfgF4aMW940Do+8MjK2ryCYWY6N0fnSYlJhQIrkBw9Y/LGLA/fOGryWvebp/lVpuwqWIgNBtBXrmNp8SZi4GTAVZ4fK+QSgY=
+SHA256 (Pkgfile) = 1e187c9515cf28adee42c6412494e3146884a157d7791b4ac0e2d8c9f91f6d78
+SHA256 (.footprint) = e18774773f31b09663583e803ad56d6dd3b5e5ac079668d70cc53baca564f64c
+SHA256 (extra-cmake-modules-6.32.0.tar.xz) = 305f4e2b82eb073be6ac3e50ace85578b3c0c409be262ccc51d445449e3d9312

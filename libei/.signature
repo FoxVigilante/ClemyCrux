@@ -1,2 +1,5 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW94yE7BHl9jIWbJBj1nSq8IpB8puSxGXaIqbJ6M+uDUEVwo4qw8G29iqp2rHm0O6iC+cf+xAURRk7c03C2ALsYiw0=
+RWSDfgF4aMW947q/BvMsnmhz8BwTDryo7noriTHlJn1vdnDDg/SI+9wpHsPoRXajmnQxm1WefKoPNOYZNKmaSzxO0K9xYGhzWAQ=
+SHA256 (Pkgfile) = bc5446b6586793e68436edfcb0d011acb081435797ba9a173b2eaa84159cee9f
+SHA256 (.footprint) = d68d6bc6d98f4696181e8dbdaef4444441137b5cd10351b9aa9ec805c98e91df
+SHA256 (libei-1.6.0.tar.gz) = 81b4b967f0e5938492434a04f7ea2e6c6d96d3e6c44700bc691821f82281e602

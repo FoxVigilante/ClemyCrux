@@ -1,2 +1,6 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW94yE7BHl9jIWbJBj1nSq8IpB8puSxGXaIqbJ6M+uDUEVwo4qw8G29iqp2rHm0O6iC+cf+xAURRk7c03C2ALsYiw0=
+RWSDfgF4aMW94+stnBn9nFjcpRQVe1JrMYOuS7q/JCqosKWfZrFW0raon9j702Hw8Fo9iPMP7uCxfskTzu61lspKmMPE7LYn8wA=
+SHA256 (Pkgfile) = 6d3ea3ea058de7adceb875685844823c595dfcbd415f3978a63e907c83d70e8a
+SHA256 (.footprint) = 349a31841bdbd36fe91655f8205bcd82fcf2558a6fb4bdbd596c57ae4c29e0c3
+SHA256 (hyprwire#0.3.1-1.tar.gz) = 92a673d40ae6a7d66fbcd0a34ec071e026e17eaeeb0040c3375e4b2a80dba737
+SHA256 (hyprwire-0.3.1-fix-c++23.patch) = e6016ddac9b32050ebf11a4f29c968d15d0b51d3464a9065e032c0281debdcb2

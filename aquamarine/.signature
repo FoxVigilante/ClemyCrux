@@ -1,2 +1,5 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW94yE7BHl9jIWbJBj1nSq8IpB8puSxGXaIqbJ6M+uDUEVwo4qw8G29iqp2rHm0O6iC+cf+xAURRk7c03C2ALsYiw0=
+RWSDfgF4aMW942QPFtku5ooNY5yR8e6m0uUrnca0YwHljcQ1OtHxK4QO5xLAYs72Mg6uOvDYAZIJwloE0zWvBivAtCYgW6guNA4=
+SHA256 (Pkgfile) = 45590f8f55bf79bb428c6830fd72aacd122bbd887ca49b9a4ad733f9275be6d4
+SHA256 (.footprint) = 72021e67c31f50598ec84b058df1ba355e440976bca22acc37a14e6be7e25978
+SHA256 (aquamarine#0.16.0-1.tar.gz) = 42339c3096c9de6582c0d71bc86b7e63334a3faf6a2b917d385ad093caf66c3c

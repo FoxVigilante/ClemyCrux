@@ -1,2 +1,5 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW94yE7BHl9jIWbJBj1nSq8IpB8puSxGXaIqbJ6M+uDUEVwo4qw8G29iqp2rHm0O6iC+cf+xAURRk7c03C2ALsYiw0=
+RWSDfgF4aMW946vkJjUOoD0+IylU4dytpR2XjPzmTgZDkYAFDXpwe391yTyFfIMGCWegPh/Rwybyba0pXGWPfbynAfNhGDq1qgc=
+SHA256 (Pkgfile) = 7399516760b284010c3c1b32a315135a43633e0b20b8fb9c8b4ac6935bba0677
+SHA256 (.footprint) = 345f472496cc81e0332c3d1ffbbd9c16992193956f4ff347d959162b90f0d1ce
+SHA256 (hyprgraphics#0.7.0-1.tar.gz) = fea19225b0bf46912e8a78f3ab35aa1680f5517c6c207b997ac4b4f088de1a02

@@ -1,2 +1,5 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW94yE7BHl9jIWbJBj1nSq8IpB8puSxGXaIqbJ6M+uDUEVwo4qw8G29iqp2rHm0O6iC+cf+xAURRk7c03C2ALsYiw0=
+RWSDfgF4aMW94z7LG21+GCiOOJFt/Vz/vPXZK9weCWSezBvweDx38Bjbj2VQ9jyLEuWPhYZ4a60KFLWmB9xiTwKUrOPXA1lscwI=
+SHA256 (Pkgfile) = a0fe2bcc49047803988744814d9686a5dfd3d97543848e4e4eb97ca4880f8051
+SHA256 (.footprint) = bcc6b0bf68d4ea8cdc7940599766c31416c7047b3430f4b222bfa4ed30f00804
+SHA256 (hyprland-guiutils#0.2.2-1.tar.gz) = 16f92a6c5a22ac58e1fc313f6b202c188da45e804e1f21ff57dfd0da5c1a01b7

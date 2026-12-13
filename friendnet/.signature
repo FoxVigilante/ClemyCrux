@@ -1,2 +1,7 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW94yE7BHl9jIWbJBj1nSq8IpB8puSxGXaIqbJ6M+uDUEVwo4qw8G29iqp2rHm0O6iC+cf+xAURRk7c03C2ALsYiw0=
+RWSDfgF4aMW94wh90pt+6j/arUMBnLXJJch3FfZs4USWs3soLR7IB8txt1Tea4qO8oRsNoWLfarcC+Butfj+L7utR3jj20QfIgY=
+SHA256 (Pkgfile) = 84285463be485d953e0bedf3b866be1d83cbefbd25677a6c36d001d1014a15af
+SHA256 (.footprint) = 077fda6e91455590b102194bdc1a15085a09dbb1ae2289db3c7a3ddab5cc7d52
+SHA256 (friendnet#1.2.2-1.tar.gz) = 2094b3411244e43e4ba0a0622e28cf6aac09bcb18412083734aa3e4a711d234b
+SHA256 (friendnet) = 0299b6944ddb1f135f8cc3b5fd1e7582ae27c2d33321b62a3f0cc4b80aa8ac3d
+SHA256 (server.json) = 172bb0a8058f6abb51f2787b9b66bcefd7c6265581954d73df209a098f24d366
