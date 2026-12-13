@@ -1,2 +1,5 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW94yE7BHl9jIWbJBj1nSq8IpB8puSxGXaIqbJ6M+uDUEVwo4qw8G29iqp2rHm0O6iC+cf+xAURRk7c03C2ALsYiw0=
+RWSDfgF4aMW943TYu72R/47ZjOpkyVEk6k4vW0XqxOVhWlQ7CsOS1KfXngjPF50VS+DMogNkWAUKoitSjtiM3GmaBWrcpBau0Qs=
+SHA256 (Pkgfile) = 1129026e655f2fd7f94bfca787fbc61a7720e46f74a159686a25aced00c7665b
+SHA256 (.footprint) = daf59d36ac112a20fe82c70d8ce878ea9bf1fe025ac9c5a7248f8743f5622674
+SHA256 (glaze-9.1.0.tar.gz) = 55f8a675397c505f9bee6c160e1c26b0085868f185d04d7a7727531fdbff4bd4
