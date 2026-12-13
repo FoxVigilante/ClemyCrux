@@ -1,0 +1,19 @@
+# Description: 7-Zip
+# URL: https://7-zip.org/
+# Maintainer: Clementine
+# Depends on: 
+# Optional: 
+
+name=7zip
+version=26.06
+release=1
+source=(https://github.com/ip7z/$name/archive/refs/tags/$version.tar.gz)
+
+build () {
+    cd $name-$version/CPP/7zip/Bundles/Alone2
+    make -j -f ../../cmpl_gcc.mak
+    install -d $PKG/usr/bin/
+    install -d $PKG/usr/lib/
+    mv b/g/ $PKG/usr/lib/7z
+    ln -s /usr/lib/7z/7zz $PKG/usr/bin/7z
+}
