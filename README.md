@@ -1,30 +1,11 @@
 # ClemyCrux
 
-## Ports:
-- aquamarine
-- friendnet (READ THE README PLZ!)
-- glaze: **Using jlngn's sources**
-- hyprcursor
-- hyprgraphics
-- hyprland
-- hyprland-guiutils
-- hyprland-protocols
-- hyprlang
-- hyprpolkitagent
-- hyprtoolkit
-- hyprutils
-- hyprwayland-scanner
-- hyprwire
-- libei: **Using jlngn's sources**
-- muparser
-- mpvpaper
-- tomlplusplus
-- xdg-desktop-portal-hyprland
-
 ## Package state:
 - glaze: **Using jlngn's sources**
 - libei: **Using jlngn's sources**
-
+- tomlplusplus: **Using jlngn's sources**
+- friendnet: (READ THE README PLZ!)
+- obs-studio: WIP
 
 ### External sources:
 jlngn: https://codeberg.org/jlngn/portastrophe
