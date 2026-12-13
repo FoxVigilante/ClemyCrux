@@ -1,27 +1,23 @@
-# Description: TOML config parser for serializer C++
-# URL: https://marzer.github.io/tomlplusplus/
-# Maintainer: Clementine
+# Description: Header-only TOML config file parser and serializer for C++17
+# URL: https://github.com/marzer/tomlplusplus/
+# Maintainer: Jay Lanagan, j at lngn dot net
+# Depends on:
 
 name=tomlplusplus
 version=3.5.1
 release=1
-source=(https://github.com/marzer/$name/archive/refs/tags/v$version.tar.gz)
-renames=($name#$version-$release.tar.gz)
+source=(https://github.com/marzer/$name/archive/v${version}/$name-$version.tar.gz)
+build() {
 
-build () {
-    mv ./*/ $name
-    cd $name
-    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/ -B ./build
-    cmake --build ./build --config Release
-    cmake --install ./build --prefix $PKG
-    mkdir $PKG/usr/lib64/pkgconfig/
+  meson setup $name-$version build \
+    --prefix=/usr \
+    --buildtype=release \
+    --wrap-mode nodownload \
+    -D build_lib=true \
+    -D b_lto=true \
+    -D b_pie=true \
+    -D strip=true
+  meson compile -C build
+  DESTDIR=$PKG meson install -C build
 
-#   echo "prefix=/usr
-#includedir=\${prefix}/include
-
-#Name: tomlplusplus
-#Description: TOML config file parser and serializer for C++
-#URL: https://marzer.github.io/tomlplusplus
-#Version: $version
-#Cflags: -I\${includedir}" > $PKG/usr/lib64/pkgconfig/tomlplusplus.pc
 }
