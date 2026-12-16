@@ -1,7 +1,7 @@
 # Description: xdg-desktop-portal backend for hyprland
 # URL: https://github.com/hyprwm/xdg-desktop-portal-hyprland
 # Maintainer: Clementine
-# Depends on: hyprland-protocols hyprlang hyprutils hyprwayland-scanner pipewire sdbus-cpp wayland-client wayland-protocols
+# Depends on: hyprland-protocols hyprlang hyprutils hyprwayland-scanner pipewire sdbus-cpp wayland-client wayland-protocols xdg-desktop-portal libspa mesa
 
 name=xdg-desktop-portal-hyprland
 version=0.5.0
@@ -13,8 +13,13 @@ renames=($name#$version-$release.tar.gz)
 build () {
     cd $name-$version
     patch -p1 -i ../type_dec_fix.patch
-    meson build --prefix=/usr
+
+    meson build --prefix=/usr --libexecdir=/usr/lib
     ninja -C build
-    cd hyprland-share-picker && make all && cd ..
     DESTDIR=$PKG ninja -C build install
+
+    cd hyprland-share-picker && \
+    cmake -B build -DCMAKE_INSTALL_PREFIX:PATH=/usr && \
+    cmake --build build
+    DESTDIR=$PKG cmake --install build
 }
