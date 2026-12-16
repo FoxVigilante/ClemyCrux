@@ -1,4 +1,7 @@
 # ClemyCrux
+I will add packages and fix bugs often but for updating them and maintaining them I'll only do it once a week. (Don't blame me!)
+I stick with stable releases and really rather avoid using Pre-Releases or cutting edge releases or anything that's not stable.
+If you want a new program/package to be added you can ask me about it.
 
 ## Package state:
 - glaze: **Using jlngn's sources**
