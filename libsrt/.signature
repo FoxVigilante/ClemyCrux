@@ -1,0 +1,5 @@
+untrusted comment: verify with /etc/ports/clemy.pub
+RWSDfgF4aMW949AGEJu4tpdF695cGymbL53y//a0PsOVQJzTEOT9+E5VxFCXTlg0brjPmcz7T1jO4CW+7xRzTymin2DA7te0dgw=
+SHA256 (Pkgfile) = d40f363b75c377d9ab02243756c9decaa885953cad70f58bee7cb6efa021553c
+SHA256 (.footprint) = 0f3724afcf74b5646e04e6213b480e2ffbace6896ddf18360ceb9e3833470e10
+SHA256 (v1.5.7.tar.gz) = 017cd1e437ef2073a4dd10ddf7b55e86bc3d6ebac0393d13bd22f6a57055d32b

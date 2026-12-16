@@ -1,0 +1,33 @@
+# Description: Free and open source software for live streaming and screen recording
+# URL: https://obsproject.com/
+# Maintainer: Clementine
+# Depends on: ffmpeg pulseaudio xorg-libxcomposite xorg-libxinerama xorg-xrandr luajit qt6-base swig xorg-libxscrnsaver extra-cmake-modules x264
+# Optional: v4l-utils wayland libsrt librist rnnoise mbedtls3 libvpl obs-websocket pipewire
+
+name=obs-studio
+version=33.0.3
+release=1
+source=(https://github.com/obsproject/$name/archive/refs/tags/$version.tar.gz
+https://github.com/troydhanson/uthash/raw/refs/heads/master/src/uthash.h
+obs-plugin.patch)
+
+build () {
+    mkdir libs
+    cp 'uthash.h' libs/
+    cd $name-$version
+    patch -p1 -i ../obs-plugin.patch
+    prt-get isinst alsa-lib || opts+="-DENABLE_ALSA=OFF"
+    prt-get isinst wayland || opts+="-DENABLE_WAYLAND=OFF"
+    prt-get isinst pipewire || opts+="-DENABLE_PIPEWIRE=OFF"
+    prt-get isinst mbedtls3 && opts+="-DMbedTLS_ROOT=/usr/lib/mbedtls3 " || opts+="-DENABLE_NEW_MPEGTS_OUTPUT=OFF "
+    prt-get isinst rnnoise || opts+="-DENABLE_RNNOISE=OFF "
+    prt-get isinst nvidia || opts+="-DENABLE_NVENC=OFF -DENABLE_FFMPEG_NVENC=OFF "
+    prt-get isinst libvpl || opts+="-DENABLE_QSV11=OFF "
+    prt-get isinst libvlc || opts+="-DENABLE_VLC=OFF "
+
+    opts+="-DENABLE_WEBSOCKET=OFF -DENABLE_AJA=OFF -DENABLE_BROWSER=OFF -DENABLE_WEBRTC=OFF -DUthash_INCLUDE_DIR=$SRC/libs/"
+
+    cmake --no-warn-unused-cli -DCMAKE_INSTALL_PREFIX:PATH=/usr $opts -B ./build
+    cmake --build ./build
+    DESTDIR=$PKG cmake --install ./build
+}

@@ -1,0 +1,17 @@
+# Description: Intel® Video Processing Library (Intel® VPL) API, dispatcher, and examples.
+# URL: https://intel.github.io/libvpl/
+# Maintainer: Clementine
+# Depends on: 
+# Optional: 
+
+name=libvpl
+version=2.17.0
+release=1
+source=(https://github.com/intel/$name/archive/refs/tags/v$version.tar.gz)
+
+build () {
+    cd $name-$version
+    cmake -B _build -DCMAKE_INSTALL_PREFIX=/usr
+    cmake --build _build
+    DESTDIR=$PKG cmake --install _build
+}

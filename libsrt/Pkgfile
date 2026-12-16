@@ -1,0 +1,17 @@
+# Description: Secure, Reliable, Transport.
+# URL: https://www.srtalliance.org/
+# Maintainer: Clementine
+
+name=libsrt
+version=1.5.7
+release=1
+source=(https://github.com/Haivision/srt/archive/refs/tags/v$version.tar.gz)
+
+build () {
+    cd srt-$version
+    ! prt-get isinst openssl && opts+="-DENABLE_ENCRYPTION=OFF"
+
+    cmake -B ./build -DCMAKE_INSTALL_PREFIX=/usr $opts
+    cmake --build ./build
+    DESTDIR=$PKG cmake --install ./build
+}

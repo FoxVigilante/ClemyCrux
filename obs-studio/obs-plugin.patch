@@ -1,0 +1,28 @@
+--- a/plugins/CMakeLists.txt	2026-12-16 09:35:21.659803635 +0000
++++ b/plugins/CMakeLists.txt	2026-12-16 09:46:08.462486399 +0000
+@@ -84,7 +84,11 @@
+ add_core_module(mac-virtualcam PLATFORMS MACOS)
+ add_core_module(nv-filters PLATFORMS WINDOWS)
+ 
+-check_obs_browser()
++if(ENABLE_BROWSER)
++    check_obs_browser()
++else()
++    message(STATUS "Skipping obs-browser")
++endif()
+ 
+ add_core_module(obs-ffmpeg)
+ add_core_module(obs-filters)
+@@ -105,7 +109,11 @@
+ )
+ add_core_module(obs-webrtc)
+ 
+-check_obs_websocket()
++if(ENABLE_WEBSOCKET)
++    check_obs_websocket()
++else()
++    message(STATUS "Skipping obs-websocket")
++endif()
+ 
+ add_core_module(obs-x264)
+ add_core_module(oss-audio PLATFORMS FREEBSD OPENBSD)

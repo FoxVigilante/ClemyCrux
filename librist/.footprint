@@ -1,0 +1,35 @@
+drwxr-xr-x	root/root	usr/
+drwxr-xr-x	root/root	usr/bin/
+-rwxr-xr-x	root/root	usr/bin/rist2rist
+-rwxr-xr-x	root/root	usr/bin/ristreceiver
+-rwxr-xr-x	root/root	usr/bin/ristsender
+-rwxr-xr-x	root/root	usr/bin/ristsrppasswd
+-rwxr-xr-x	root/root	usr/bin/risttunnel
+-rwxr-xr-x	root/root	usr/bin/udp2udp
+drwxr-xr-x	root/root	usr/include/
+drwxr-xr-x	root/root	usr/include/librist/
+-rw-r--r--	root/root	usr/include/librist/common.h
+-rw-r--r--	root/root	usr/include/librist/headers.h
+-rwxr-xr-x	root/root	usr/include/librist/librist.h
+-rw-r--r--	root/root	usr/include/librist/librist_config.h
+-rw-r--r--	root/root	usr/include/librist/librist_srp.h
+-rw-r--r--	root/root	usr/include/librist/logging.h
+-rw-r--r--	root/root	usr/include/librist/oob.h
+-rw-r--r--	root/root	usr/include/librist/opt.h
+-rw-r--r--	root/root	usr/include/librist/peer.h
+-rw-r--r--	root/root	usr/include/librist/receiver.h
+-rw-r--r--	root/root	usr/include/librist/sender.h
+-rw-r--r--	root/root	usr/include/librist/stats.h
+-rw-r--r--	root/root	usr/include/librist/sync.h
+-rw-r--r--	root/root	usr/include/librist/transport.h
+-rw-r--r--	root/root	usr/include/librist/tun.h
+-rw-r--r--	root/root	usr/include/librist/tunnel.h
+-rw-r--r--	root/root	usr/include/librist/udpsocket.h
+-rw-r--r--	root/root	usr/include/librist/urlparam.h
+-rw-r--r--	root/root	usr/include/librist/version.h
+drwxr-xr-x	root/root	usr/lib/
+lrwxrwxrwx	root/root	usr/lib/librist.so -> librist.so.4
+lrwxrwxrwx	root/root	usr/lib/librist.so.4 -> librist.so.4.13.0
+-rwxr-xr-x	root/root	usr/lib/librist.so.4.13.0
+drwxr-xr-x	root/root	usr/lib/pkgconfig/
+-rw-r--r--	root/root	usr/lib/pkgconfig/librist.pc

@@ -1,0 +1,16 @@
+# Description: A library that can be used to easily add the RIST protocol to your application.
+# URL: https://code.videolan.org/rist/librist
+# Maintainer: Clementine
+
+name=librist
+version=0.2.21
+release=1
+source=(https://code.videolan.org/rist/$name/-/archive/v$version/$name-v$version.tar.gz)
+
+build () {
+    cd $name-v$version
+    meson setup build --prefix=/usr --libdir=lib --buildtype=release
+    meson compile -C build 
+
+    DESTDIR=$PKG meson install -C build
+}

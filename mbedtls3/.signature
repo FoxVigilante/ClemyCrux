@@ -1,0 +1,7 @@
+untrusted comment: verify with /etc/ports/clemy.pub
+RWSDfgF4aMW942j2ArIAttx1uQW4/YPkKlojcJVdR5xajTUzW1L7xOcdw6hIiSzlkzY/IzB3bKFiGetqzWibopxGeO2rNnVF5gA=
+SHA256 (Pkgfile) = 0a72ebad34f97222ba1e9dcf36df2e3ed5c5955229771bf5d5b195c3b9096cfc
+SHA256 (.footprint) = 7b7ec7c3c99b2958db87edfa8175e7dca58ea1063952b8c01b1bb284010bad94
+SHA256 (mbedtls-3.6.8.tar.gz) = c598679966bb634caa89714fb1b67dc355e99514457f989e0770fd79d2939474
+SHA256 (mbedtls-framework-ced31491c5ec907a6be533512f19dc1779230ac1.tar.gz) = 66c5bea27c94cb0e6838c741593e1832497f386b639d64f0a3c3dbf1d71f9055
+SHA256 (TF-PSA-Crypto-4674a5360406776eacd23dc09cec9c386e769a52.zip) = ca74086b71b1340262beb117d6aa71c44e3f8d3ddff97030a9bd8f040af41bc4

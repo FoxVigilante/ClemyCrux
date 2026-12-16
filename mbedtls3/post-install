@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "/usr/mbedtls3/lib" > /etc/ld.so.conf.d/mbedtls.conf
+ldconfig

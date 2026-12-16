@@ -1,0 +1,16 @@
+# Description: Audio device and application capture for OBS Studio using PipeWire.
+# URL: https://github.com/dimtpap/obs-pipewire-audio-capture
+# Maintainer: Clementine
+# Depends on: obs-studio wireplumber pipewire
+
+name=obs-pipewire-audio-capture
+version=1.2.2
+release=1
+source=(https://github.com/dimtpap/$name/archive/refs/tags/$version.tar.gz)
+
+build () {
+    cd $name-$version
+    cmake -B build -DCMAKE_INSTALL_PREFIX="/usr" -DCMAKE_BUILD_TYPE=RelWithDebInfo
+    cmake --build build
+    DESTDIR=$PKG cmake --install build
+}

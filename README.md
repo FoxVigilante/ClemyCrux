@@ -8,7 +8,7 @@ If you want a new program/package to be added you can ask me about it.
 - libei: **Using jlngn's sources**
 - tomlplusplus: **Using jlngn's sources**
 - friendnet: (READ THE README PLZ!)
-- obs-studio: WIP
+- obs-studio: Usable but there are no web-socket or web-rtc or browser support yet.
 
 ### External sources:
 jlngn: https://codeberg.org/jlngn/portastrophe
