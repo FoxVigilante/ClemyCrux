@@ -4,10 +4,12 @@ d:libvpl
 d:aquamarine
 d:obs-pipewire-audio-capture
 d:tomlplusplus
+d:sqlcipher
 d:glaze
 d:friendnet
 d:hyprwayland-scanner
 d:hyprtoolkit
+d:dinox
 d:obs-studio
 d:libsrt
 d:lcov
@@ -46,6 +48,10 @@ f:e95e8a9fe39ce5f1241c1069f6f05929:obs-pipewire-audio-capture/Pkgfile
 f:e41acd0928a76a0d01d64646ba412754:tomlplusplus/.signature
 f:4e31b86f37988f28d3b79d0a61db3db9:tomlplusplus/.footprint
 f:1b8c85905708dd2e57ee6ce4c0f35e0c:tomlplusplus/Pkgfile
+f:872965bf7234129a108e25e9ebd6cc22:sqlcipher/.signature
+f:87437ae544eae80e2a83b3e25980d1a4:sqlcipher/sqlite3.pc
+f:bdd1f160b5e880368eeb133ab5b4b78d:sqlcipher/.footprint
+f:843d0d927fdd4027a38975190d2d96fe:sqlcipher/Pkgfile
 f:4f7173499453648e36bc6958ceb1a297:glaze/.signature
 f:79f1770bf2924a1a886df652956e8647:glaze/.footprint
 f:402e14f72e58c2a781121f4c165a2a4c:glaze/Pkgfile
@@ -64,6 +70,9 @@ f:f9e3b8a5819c20cdcd57d929ba091106:hyprtoolkit/stdc20++.patch
 f:850a61b4ddfcd9dea90766418840c556:hyprtoolkit/.footprint
 f:de5dd7bebd862907a32714d897bb4a08:hyprtoolkit/Pkgfile
 f:f7626597f4a64a45508cc96628ccbedc:hyprtoolkit/function_call_fix.patch
+f:0fc7138f94b15fd7441a42cca74d9e22:dinox/.footprint
+f:ec5a80978887e59927bb19d49b3b3ae7:dinox/Pkgfile
+f:027859ba86a467644ce844d113026509:dinox/.md5sum
 f:b74628293e6e5df3cc83b37d49b5c2db:obs-studio/.signature
 f:0c0320704c455a7cddb51618a7a0106c:obs-studio/.footprint
 f:8ea12ee4b8d8841e332b8be454d3867e:obs-studio/uthash.h
@@ -115,11 +124,12 @@ f:18fa409c4bb285e2bd2a02ae0621c897:libei/.footprint
 f:14df0c99dffb0209551080ddfae25131:libei/Pkgfile
 f:a4446ff30217552b914ad9add87cc306:dino/.signature
 f:d594775a6f281cb0adbd4711b9b38da5:dino/.footprint
-f:4f3a7335075059d4a6262ae3015bf649:dino/Pkgfile
+f:bd50d4fb51e665a6bde6ee5410f523ab:dino/Pkgfile
 f:cd30af3ebd11cdd97a699893859e7b27:extra-cmake-modules/.signature
 f:6feb41667403e36f7b0c0319292dd6b7:extra-cmake-modules/.footprint
 f:2a7d3e8db6bdb6191ecf95bd27f52add:extra-cmake-modules/Pkgfile
 f:e040a439f320c0a75aa7c47a0d059877:mbedtls3/.signature
+f:f2e09a32fec0a482bb0460786189099a:mbedtls3/README
 f:06ac1f2e3c8ff67de0731fe896320adc:mbedtls3/.footprint
 f:9820f0e132e8d08f3dfd1d2064202f36:mbedtls3/Pkgfile
 f:2a1fc2cf4aff7c64ad3f09b74d0df41b:mbedtls3/post-install

@@ -1,7 +1,7 @@
 # Description: Modern XMPP ("Jabber") Chat Client using GTK/Vala
 # URL: https://dino.im/
 # Maintainer: Clementine
-# Depends on: libadwaita gettext icu libgee qrencode sqlite3 gpgme libgcrypt libomemo-c libsrtp glib-networking libnice libsoup3 gstreamer webrtc-audio-processing
+# Depends on: libadwaita gettext icu libgee qrencode sqlite3 gpgme libgcrypt libomemo-c libsrtp glib-networking libnice libsoup3 gstreamer vala
 # Optional: ttf-nerd-fonts-symbols
 
 name=dino
