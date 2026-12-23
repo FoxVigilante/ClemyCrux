@@ -1,0 +1,28 @@
+# Description: Secure XMPP messenger for Linux and Windows with encrypted chat, calls, files, optional Tor, MQTT and automation APIs.
+# URL: https://dinox.im/
+# Maintainer: Clementine
+# Depends on: libsecret vala gtk4 libadwaita sqlcipher libunbound gstreamer gst-plugins-bad gst-plugins-good ffmpeg xorg-libxcb libnice gnutls libsrtp libgcrypt gnupg openssl libcanberra
+# Optional: alsa pulseaudio pipewire
+
+name=dinox
+version=2.4.9
+release=1
+source=(https://git.dinox.im/dinoxim/$name/releases/download/v$version/$name-$version.tar.gz)
+
+build () {
+    cd $name-$version
+
+    test "$(uname -m)" = x86_64 || {
+        echo "This DinoX build path currently requires x86_64." >&2
+        false
+    }
+
+
+    prt-get isinst libva && buildOPT+="-Dplugin-rtp-vaapi=enabled "
+    prt-get isinst openh264 && buildOPT+="-Dplugin-rtp-h264=enabled"
+    buildOPT+="-Dplugin-google-webrtc=disabled -Dplugin-http-files=enabled -Dplugin-ice=enabled -Dplugin-omemo=enabled  -Dplugin-openpgp=enabled -Dplugin-notification-sound=enabled -Ddnssec=enabled"
+
+    meson setup build --prefix=/usr $buildOPT --buildtype=release
+    meson compile -C build
+    DESTDIR=$PKG meson install -C build --no-rebuild
+}

@@ -1,0 +1,5 @@
+Mbedtls version 3 is installed in a different directory (/usr/mbedtls3/lib) to not overlap with mbedtls4
+Which is needed to be added to the ld path list
+The post install script takes care of this but if you wanna do it yourself these are the steps:
+echo "/usr/mbedtls3/lib" > /etc/ld.so.conf.d/mbedtls.conf
+ldconfig
