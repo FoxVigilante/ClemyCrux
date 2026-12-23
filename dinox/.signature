@@ -1,0 +1,6 @@
+untrusted comment: verify with /etc/ports/clemy.pub
+RWSDfgF4aMW94yccIFubW5GmtS3/IpBVw7kQpwOH7QU9Opqo9w0MQka4ZHE/e0Rg/hSDU9TnAfhFto83S2Lo90H3+CDjfde4cwo=
+SHA256 (Pkgfile) = 700704d451ad8a878e21d5b649fabc57fe91acbdcea82b97f2e38001d6cdaa42
+SHA256 (.footprint) = ea5acb61a4e726092faf603f92f7286642b91833caecde8611ba0c6fc9fc9936
+SHA256 (dinox-2.4.9.tar.gz) = 338bd37086e937ba4d9fb1cae63bb380a6c351e922b333df3cf5daca8ff22288
+SHA256 (libwebrtc-m152-linux-x86_64-runtime-abi40-ipc11-sha256-6a4f37dfed1a.tar.gz) = 6a4f37dfed1a28bf65e22a89350d589cdb21d278c9dff5ab8518ad01b3a451d8

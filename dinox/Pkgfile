@@ -1,15 +1,17 @@
 # Description: Secure XMPP messenger for Linux and Windows with encrypted chat, calls, files, optional Tor, MQTT and automation APIs.
 # URL: https://dinox.im/
 # Maintainer: Clementine
-# Depends on: libsecret vala gtk4 libadwaita sqlcipher libunbound gstreamer gst-plugins-bad gst-plugins-good ffmpeg xorg-libxcb libnice gnutls libsrtp libgcrypt gnupg openssl libcanberra
+# Depends on: libsecret vala gtk4 libadwaita sqlcipher libunbound gstreamer gst-plugins-bad gst-plugins-good ffmpeg xorg-libxcb libnice gnutls libgcrypt gnupg openssl libcanberra
 # Optional: alsa pulseaudio pipewire
 
 name=dinox
 version=2.4.9
 release=1
-source=(https://git.dinox.im/dinoxim/$name/releases/download/v$version/$name-$version.tar.gz)
+source=(https://git.dinox.im/dinoxim/$name/releases/download/v$version/$name-$version.tar.gz
+https://git.dinox.im/dinoxim/dinox/releases/download/vendor-deps/libwebrtc-m152-linux-x86_64-runtime-abi40-ipc11-sha256-6a4f37dfed1a.tar.gz)
 
 build () {
+
     cd $name-$version
 
     test "$(uname -m)" = x86_64 || {
@@ -17,12 +19,12 @@ build () {
         false
     }
 
+    buildOPT+="-Dplugin-google-webrtc=enabled -Dplugin-rtp=disabled -Dplugin-http-files=enabled -Dplugin-ice=enabled -Dplugin-omemo=enabled  -Dplugin-openpgp=enabled -Dplugin-notification-sound=enabled -Ddnssec=enabled"
 
-    prt-get isinst libva && buildOPT+="-Dplugin-rtp-vaapi=enabled "
-    prt-get isinst openh264 && buildOPT+="-Dplugin-rtp-h264=enabled"
-    buildOPT+="-Dplugin-google-webrtc=disabled -Dplugin-http-files=enabled -Dplugin-ice=enabled -Dplugin-omemo=enabled  -Dplugin-openpgp=enabled -Dplugin-notification-sound=enabled -Ddnssec=enabled"
-
-    meson setup build --prefix=/usr $buildOPT --buildtype=release
+    meson setup build --prefix=/usr $buildOPT --buildtype=release -Dgoogle-libwebrtc-wrapper=enabled -Dgoogle-libwebrtc-runtime-root="$SRC/libwebrtc-m152-linux-x86_64-runtime"
     meson compile -C build
     DESTDIR=$PKG meson install -C build --no-rebuild
+    rm $PKG/usr/share/{licenses} -rf
+    mv $PKG/usr/libexec/* $PKG/usr/bin/
+    rm $PKG/usr/libexec -rf
 }
