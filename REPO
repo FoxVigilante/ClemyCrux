@@ -70,8 +70,9 @@ f:f9e3b8a5819c20cdcd57d929ba091106:hyprtoolkit/stdc20++.patch
 f:850a61b4ddfcd9dea90766418840c556:hyprtoolkit/.footprint
 f:de5dd7bebd862907a32714d897bb4a08:hyprtoolkit/Pkgfile
 f:f7626597f4a64a45508cc96628ccbedc:hyprtoolkit/function_call_fix.patch
-f:0fc7138f94b15fd7441a42cca74d9e22:dinox/.footprint
-f:ec5a80978887e59927bb19d49b3b3ae7:dinox/Pkgfile
+f:6a7850c7269ff0a318761c7b042086da:dinox/.signature
+f:10af8ba71a002a4182341170cb7be31c:dinox/.footprint
+f:20f58880aca11052d84afff34136b983:dinox/Pkgfile
 f:027859ba86a467644ce844d113026509:dinox/.md5sum
 f:b74628293e6e5df3cc83b37d49b5c2db:obs-studio/.signature
 f:0c0320704c455a7cddb51618a7a0106c:obs-studio/.footprint
