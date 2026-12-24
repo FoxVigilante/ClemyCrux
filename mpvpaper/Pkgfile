@@ -1,5 +1,5 @@
 # Description: A video wallpaper program for wlroots based wayland compositors.
-# URL: https://github.com/GhostNaN/mpv
+# URL: https://github.com/GhostNaN/mpvpaper
 # Maintainer: Clementine
 # Depends on: wlroots mpv xorg-libpixman
 

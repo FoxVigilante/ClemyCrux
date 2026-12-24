@@ -3,7 +3,7 @@
 # Maintainer: Clementine
 
 name=hyprutils
-version=0.14.4
+version=0.14.5
 release=1
 source=(https://github.com/hyprwm/$name/archive/refs/tags/v$version.tar.gz)
 renames=($name#$version-$release.tar.gz)
