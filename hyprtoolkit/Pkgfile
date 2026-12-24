@@ -3,7 +3,7 @@
 # Maintainer: Clementine
 
 name=hyprtoolkit
-version=0.7.0
+version=0.8.0
 release=1
 source=(https://github.com/hyprwm/$name/archive/refs/tags/v$version.tar.gz
 function_call_fix.patch
