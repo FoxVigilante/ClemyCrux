@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW94ygyLPkstAt9lEwS7cH6wf/x6A2XAK6/gTau1LBOF29AF3r92N7IMe+eGNdQR3cA/B6cetdhcKksKJ3/t6vRzgc=
-SHA256 (Pkgfile) = e0bfa2611c2e7ae6549aeb2aa699bfdde4af9897646b24c5830ea54caa03f19d
+RWSDfgF4aMW941Cwr94VXSJHYuAjpkBy/Mm+fbHxcMWedduXWv0EZn+1yPjJv9oUhRCbZGO3xXFmuIIw8Su5xrwppDG959gM8AM=
+SHA256 (Pkgfile) = d3c23fba20948afc6a6a9221214914742b92387feeb1490b4d7e4f774f87bb08
 SHA256 (.footprint) = 98cf28fc903a6a72b61170ff84ad41f45a155b75fd75e9ed048256d87c3b446e
 SHA256 (hyprwayland-scanner#0.4.6-1.tar.gz) = 05f55fd1a20d8ca81b5030980fdb7c87147749230145bdb3745af2741d617f5c

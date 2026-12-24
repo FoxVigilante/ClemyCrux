@@ -1,0 +1,12 @@
+--- a/src/image/Image.cpp	2026-12-24 17:12:15.065435883 +0000
++++ b/src/image/Image.cpp	2026-12-24 17:21:48.972430562 +0000
+@@ -298,7 +298,8 @@
+     std::vector<uint8_t> result;
+ 
+     const auto           RESULT = (*ENCODER)(VIEW, options, [&result](std::span<const uint8_t> data) {
+-        result.append_range(data);
++        // result.append_range(data);
++        result.insert(result.end(), data.begin(), data.end());
+         return true;
+     });
+ 

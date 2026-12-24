@@ -7,7 +7,8 @@ version=0.8.0
 release=1
 source=(https://github.com/hyprwm/$name/archive/refs/tags/v$version.tar.gz
 function_call_fix.patch
-stdc20++.patch)
+stdc20++.patch
+SPixelBuffer_namespace.patch)
 renames=($name#$version-$release.tar.gz)
 
 
@@ -16,7 +17,9 @@ build () {
     cd $name
     patch -p1 -i ../function_call_fix.patch
     patch -p1 -i ../stdc20++.patch
-    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/ -B ./build
+    patch -p1 -i ../SPixelBuffer_namespace.patch
+
+    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/usr -B ./build
     cmake --build ./build --config Release
-    cmake --install ./build --prefix $PKG
+    DESTDIR=$PKG cmake --install ./build
 }

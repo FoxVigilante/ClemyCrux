@@ -15,7 +15,7 @@ build () {
     mv ./*/ $name
     cd $name
     patch -p1 -i ../$name-$version-fix-c++23.patch
-    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/ -B ./build
+    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/usr -B ./build
     cmake --build ./build --config Release
-    cmake --install ./build --prefix $PKG
+    DESTDIR=$PKG cmake --install ./build
 }

@@ -7,13 +7,17 @@
 name=hyprgraphics
 version=0.9.0
 release=1
-source=(https://github.com/hyprwm/$name/archive/refs/tags/v$version.tar.gz)
+source=(https://github.com/hyprwm/$name/archive/refs/tags/v$version.tar.gz
+cpp20fix.patch)
 renames=($name#$version-$release.tar.gz)
 
 build () {
     mv ./*/ $name
     cd $name
-    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/ -B ./build
+
+    patch -p1 -i ../cpp20fix.patch
+
+    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/usr -B ./build
     cmake --build ./build --config Release
-    cmake --install ./build --prefix $PKG
+    DESTDIR=$PKG cmake --install ./build
 }

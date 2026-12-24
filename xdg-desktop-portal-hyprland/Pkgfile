@@ -6,20 +6,18 @@
 name=xdg-desktop-portal-hyprland
 version=1.5.0
 release=1
-source=(https://github.com/hyprwm/$name/archive/refs/tags/v$version.tar.gz
-type_dec_fix.patch)
+source=(https://github.com/hyprwm/$name/archive/refs/tags/v$version.tar.gz)
 renames=($name#$version-$release.tar.gz)
 
 build () {
     cd $name-$version
-    patch -p1 -i ../type_dec_fix.patch
 
-    meson build --prefix=/usr --libexecdir=/usr/lib
-    ninja -C build
-    DESTDIR=$PKG ninja -C build install
-
-    cd hyprland-share-picker && \
-    cmake -B build -DCMAKE_INSTALL_PREFIX:PATH=/usr && \
+    cmake -DCMAKE_INSTALL_LIBEXECDIR=/usr/lib -DCMAKE_INSTALL_PREFIX=/usr -B build
     cmake --build build
     DESTDIR=$PKG cmake --install build
+
+#    cd hyprland-share-picker && \
+#    cmake -B build -DCMAKE_INSTALL_PREFIX:PATH=/usr && \
+#    cmake --build build
+#    DESTDIR=$PKG cmake --install build
 }

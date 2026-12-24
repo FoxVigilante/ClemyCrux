@@ -1,7 +1,7 @@
 # Description: A highly customizable Wayland compositor
 # URL: https://github.com/hyprwm/hyprland
 # Maintainer: Clementine
-# Depends on: python3-attrs aquamarine git libdrm mesa glslang wayland-protocols hyprwayland-scanner cairo hyprlang hyprcursor hyprgraphics re2 lcms2 muparser xorg-xcb-util-errors hyprwire hyprland-protocols glaze libinput libcanberra libei
+# Depends on: python3-attrs aquamarine git libdrm mesa glslang wayland-protocols hyprwayland-scanner cairo hyprlang hyprcursor hyprgraphics re2 lcms2 muparser xorg-xcb-util-errors hyprwire hyprland-protocols glaze libinput libcanberra libei udis86
 # Optional: hyprland-guiutils xdg-desktop-portal-hyprland hyprpolkitagent
 
 name=hyprland
@@ -20,9 +20,10 @@ build () {
     patch -p1 -i ../bpo.patch
     patch -p1 -i ../misc.patch
 
-    ! prt-get isinst xorg-xwayland && HYPRFLAGS+="-DNO_XWAYLAND:STRING=true"
+    prt-get isinst xorg-xwayland || HYPRFLAGS+="-DNO_XWAYLAND:STRING=true"
+    prt-get isinst systemd || HYPRFLAGS+="-DNO_SYSTEMD:STRING=true -DNO_UWSM:STRING=true"
 
-    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DNO_SYSTEMD:STRING=true -DNO_UWSM:STRING=true $HYPRFLAGS -DCMAKE_INSTALL_PREFIX:PATH=/ -B ./build
+    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release $HYPRFLAGS -DCMAKE_INSTALL_PREFIX:PATH=/usr -B ./build
     cmake --build ./build --config Release
-    cmake --install ./build --prefix $PKG
+    DESTDIR=$PKG cmake --install ./build
 }

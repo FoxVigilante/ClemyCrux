@@ -11,8 +11,8 @@ renames=($name#$version-$release.tar.gz)
 build () {
     mv ./*/ $name
     cd $name
-    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX=/ -B ./build
+    cmake --no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX=/usr -B ./build
     cmake --build ./build --config Release
-    cmake --install ./build --prefix $PKG
+    DESTDIR=$PKG cmake --install ./build
     mv $PKG/include/ $PKG/usr/
 }

@@ -1,7 +1,7 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW947nk5qlfBT9GBreCFl7n2QnPfs8QQH3lSfMWeUQ3kRISOHLU6dCyK6v8WyiWAQD2aspt3Yi4M3ubJHbJhF54RgM=
-SHA256 (Pkgfile) = 85f38d26015eb837c4884eabbc9e5bf3afc27334bff80e617c08c8979fe54597
-SHA256 (.footprint) = 948d4fbc84ec8d8a4e2f6c729f4dad0731045ad5344b5cde98af819d07d6ea68
+RWSDfgF4aMW949Unosg1rpt8K5HDebYQgfV331/WfkYq10q+GOqdDVjGB63iG6htvXLK3tzAGLphwCyXAv8Ds0ps2PeQcdsQEgU=
+SHA256 (Pkgfile) = 73418f8d21bf2b28ffa3530d02081f4ea6a33e024443764c95c3140788956799
+SHA256 (.footprint) = f8c7c429afab53824c76c3f45bfe323854d24051cf2e82613de6e90b635be062
 SHA256 (hyprland#0.57.2-1.tar.gz) = 0cdb163cb560bef78b24a9b54d23a5ebe96028a614eb215ea13ecfcc82d305fb
 SHA256 (embed.patch) = 7ecc7369ada74a56574ae8edf5c593a88af39d236230c09aaca23b8bb7887720
 SHA256 (bpo.patch) = f2a3c9c74045adf8ec236776a2c383ee46fcceb4d62c6cf43bd5d6f5acd8e0d9

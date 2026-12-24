@@ -1,0 +1,17 @@
+# Description: Disassembler Library for x86 and x86-64
+# URL: https://github.com/vmt/udis86/
+# Maintainer: Clementine
+
+name=udis86
+version=1.7.2
+release=1
+source=(https://github.com/canihavesomecoffee/udis86/archive/refs/heads/master.zip)
+
+build () {
+    cd $name-master
+
+    ./autogen.sh
+    ./configure --prefix=/usr --enable-shared --with-python=/usr/bin/python3
+    make
+    make DESTDIR=$PKG install
+}

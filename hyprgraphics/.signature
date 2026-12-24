@@ -1,5 +1,6 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW946vkJjUOoD0+IylU4dytpR2XjPzmTgZDkYAFDXpwe391yTyFfIMGCWegPh/Rwybyba0pXGWPfbynAfNhGDq1qgc=
-SHA256 (Pkgfile) = 7399516760b284010c3c1b32a315135a43633e0b20b8fb9c8b4ac6935bba0677
-SHA256 (.footprint) = 345f472496cc81e0332c3d1ffbbd9c16992193956f4ff347d959162b90f0d1ce
-SHA256 (hyprgraphics#0.7.0-1.tar.gz) = fea19225b0bf46912e8a78f3ab35aa1680f5517c6c207b997ac4b4f088de1a02
+RWSDfgF4aMW945kIH5apUJpTIPkBGAmz+NehX9+Fv4J+y9qfaursUDzGhU29S+DcWgU38fQhdZ3f2yTjaQjPvz0TTMNpZmaVfwA=
+SHA256 (Pkgfile) = 08e07b7698d11f491a3baae04ecc7b561460a2129752fe1ca3da0732546b8d32
+SHA256 (.footprint) = d36b4352ffbc39c7108121e4bd4bf8942e22fc2e88f4884666a00a9493f6466e
+SHA256 (hyprgraphics#0.9.0-1.tar.gz) = 3767a6679f36b4c2ae5dacf42cf1f4d0cf9ba43752990ea15729461d141b9641
+SHA256 (cpp20fix.patch) = fda085fe2e9e8a014de5b958ceba9b400657ef5bf27bd64b9a507ad660582dc5

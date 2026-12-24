@@ -2,6 +2,7 @@ drwxr-xr-x	root/root	usr/
 drwxr-xr-x	root/root	usr/bin/
 -rwxr-xr-x	root/root	usr/bin/Hyprland
 -rwxr-xr-x	root/root	usr/bin/hyprctl
+lrwxrwxrwx	root/root	usr/bin/hyprland -> /usr/bin/Hyprland
 -rwxr-xr-x	root/root	usr/bin/hyprpm
 -rwxr-xr-x	root/root	usr/bin/start-hyprland
 drwxr-xr-x	root/root	usr/include/

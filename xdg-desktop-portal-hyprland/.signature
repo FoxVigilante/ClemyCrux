@@ -1,6 +1,5 @@
 untrusted comment: verify with /etc/ports/clemy.pub
-RWSDfgF4aMW9424FTYUrA/GGw9ckVRusQpsXhH4HMN4QCh+wBo36DvEXLguP0mlsMwYTyPSDs045csPx6Cl7xeyMeUv16Tjyhwk=
-SHA256 (Pkgfile) = f88dde94f44372282f2b46632b820db4bd8599d34ca6538a3c12e899f743a31e
-SHA256 (.footprint) = 0464cb20be54938d84c72383bab1fc848399706b5296bdd42bb168639bcc3eb0
-SHA256 (xdg-desktop-portal-hyprland#0.5.0-1.tar.gz) = d346cbe170e7042d5e364242a715d021d9b8da2078a169771cf84cda13f24e76
-SHA256 (type_dec_fix.patch) = 7aab2527c475b389bf719aeb0752ca7e441f973ab351890eca2f5e35921313d7
+RWSDfgF4aMW94yydFZej0gsdFrDq9z+eJ6xjS9SllmwMh71Bu00H4QM8fKRknxK+dtWkZx+EM8RiHUCS/vPL5CqUMsYcAmFYiww=
+SHA256 (Pkgfile) = 7228b7996f07f85e9c75206e1738756e25407c7a3f778c9939a09ae3544876cf
+SHA256 (.footprint) = c4a1aa495bfe2d0809388b3b773031145dbe9707c3f6ee8644a75ebc68dbd4d2
+SHA256 (xdg-desktop-portal-hyprland#1.5.0-1.tar.gz) = 8f9eddad706b0bbca2dc24f9894e07969ec5aed163249d6eac3932cfaf38e6a9
